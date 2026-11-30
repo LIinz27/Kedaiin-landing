@@ -183,29 +183,39 @@
 
   <section class="section" id="baru">
     <div class="wrap">
-      <p class="eyebrow">Rilis 1.2.15 · 29 November 2026</p>
-      <h2>Apa yang baru di 1.2.15</h2>
-      <p class="section__lead">Tiga perbaikan pada alur pembaruan: aplikasi tidak lagi menyebut macet terlalu cepat, tombol pasang berubah merah begitu siap ditekan, dan pengembalian versi tidak lagi membuang alat perbaikan.</p>
+      <p class="eyebrow">Rilis 1.2.16 · 30 November 2026</p>
+      <h2>Apa yang baru di 1.2.16</h2>
+      <p class="section__lead">Lima perbaikan supaya uang pelanggan dan angka laporan tidak lagi berselisih: DP yang sudah masuk tidak bisa hilang, laporan sama dengan layar, dan kasir tetap jalan saat internet mati.</p>
 
       <ul class="changes">
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Pembaruan</p>
-          <h3>Pembaruan tidak lagi menyerah terlalu cepat, dan tidak salah menyebut gagal</h3>
-          <p>Dulu aplikasi menyebut pembaruan macet hanya karena beberapa saat tidak ada kabar, padahal unduhannya masih jalan. Sekarang aplikasi menunggu sampai 90 detik tanpa kemajuan sebelum menyebut macet. Sebelum itu, versi yang terpasang diperiksa lebih dulu: kalau ternyata pembaruannya sudah masuk, layar menampilkan “selesai”, bukan galat.</p>
+          <p class="changes__tag changes__tag--new">Uang pelanggan</p>
+          <h3>Uang DP tidak lagi bisa hilang saat meja digabung, tagihan didiskon, atau dibatalkan</h3>
+          <p>Kalau pelanggan sudah membayar sebagian, lalu bill-nya digabung, didiskon, atau dibatalkan sampai nilainya lebih kecil dari uang yang sudah masuk, aplikasi menolak dengan menyebut angkanya. Kelebihan uang hanya bisa dikembalikan lewat refund yang tercatat, dan buktinya bisa dicetak.</p>
         </li>
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Tombol pasang</p>
-          <h3>Tombol “Pasang sekarang” berubah merah begitu kata konfirmasi PASANG benar</h3>
-          <p>Untuk memasang, kata konfirmasi PASANG diketik lebih dulu. Begitu kata itu benar, tombolnya berubah merah — tanda jelas bahwa yang akan ditekan memang tombol pemasangan, bukan tombol biasa yang bisa tertekan tanpa sengaja.</p>
+          <p class="changes__tag changes__tag--new">Laporan</p>
+          <h3>Angka di laporan dan berkas CSV selalu sama dengan yang tampil di layar</h3>
+          <p>Omzet di laporan kini sama persis dengan jumlah rincian cara bayar, dan berkas CSV/Excel yang diunduh memakai angka yang sama — tidak ada lagi dua versi angka. Laba dihitung dari harga setelah diskon.</p>
         </li>
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Pulihkan</p>
-          <h3>Mengembalikan versi lama tidak menghapus alat perbaikan</h3>
-          <p>Kalau pemasangan dibatalkan dan aplikasi dikembalikan ke versi sebelumnya, skrip pemulihan yang tersimpan di mesin tetap versi terbaru. Jadi alat perbaikannya tidak ikut hilang bersama versi yang dibatalkan.</p>
+          <p class="changes__tag changes__tag--new">Tanpa internet</p>
+          <h3>Kasir tetap menerima pesanan saat internet mati, tanpa menagih dua kali</h3>
+          <p>Katalog dan denah meja dibaca dari simpanan di perangkat, ketukan menu masuk antrean lalu terkirim sendiri saat sambungan kembali, dan kasir tidak terlempar ke layar login. Pembayaran yang antre pada bill yang sudah kena DP hanya menagih sisanya, bukan total.</p>
+        </li>
+        <li class="reveal">
+          <p class="changes__tag changes__tag--new">Akun</p>
+          <h3>Akun yang dinonaktifkan langsung terputus, tidak menunggu 12 jam</h3>
+          <p>Begitu pemilik menonaktifkan akun atau mengubah perannya, sesi orang itu langsung berakhir — dulu masih bisa dipakai sampai 12 jam. Pelayan juga tidak lagi melihat angka uang atau HPP.</p>
+        </li>
+        <li class="reveal">
+          <p class="changes__tag changes__tag--new">Perbaikan kecil</p>
+          <h3>Beberapa hal kecil yang membuat kerja harian lebih rapi</h3>
+          <p>Struk kini mencetak baris diskon, uang tunai tanpa shift tidak lagi masuk dua laci, dan angka panjang tidak bertumpuk di layar kecil.</p>
         </li>
       </ul>
 
-      <p class="hint">Riwayat 1.2.14 (29 November 2026): server resto tetap hidup di jaringan yang tidak mendukung penemuan otomatis, dan server menyala sendiri setelah laptop reboot walau memakai baterai.</p>
+      <p class="hint">Riwayat 1.2.15 (29 November 2026): tiga perbaikan alur pembaruan — aplikasi menunggu sampai 90 detik tanpa kemajuan sebelum menyebut macet, tombol pasang berubah merah setelah kata PASANG benar, dan pengembalian versi tidak membuang alat perbaikan.</p>
 
       <ul class="shots">
         <li class="reveal">
@@ -251,27 +261,27 @@
     <div class="wrap">
       <p class="eyebrow">Unduhan</p>
       <h2>Tiga berkas, tiga peran.</h2>
-      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.2.15. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
+      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.2.16. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
 
       <ul class="dl">
         <li class="dl__card dl__card--main reveal">
           <p class="dl__k">01 · Mulai di sini</p>
           <h3>Pemasangan server resto</h3>
           <p>PC server (kasir + dapur). 43 MB.</p>
-          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/Kedaiin-Setup-1.2.15.exe" target="_blank" rel="noopener">Versi lengkap (335 MB, untuk PC tanpa internet)</a></p>
-          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/Kedaiin-Setup-1.2.15-slim.exe" target="_blank" rel="noopener">Unduh installer (43 MB)</a></p>
+          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-Setup-1.2.16.exe" target="_blank" rel="noopener">Versi lengkap (335 MB, untuk PC tanpa internet)</a></p>
+          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-Setup-1.2.16-slim.exe" target="_blank" rel="noopener">Unduh installer (43 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">02 · PC kedua &amp; ketiga</p>
           <h3>Aplikasi kasir &amp; pelayan (PC)</h3>
           <p>Untuk PC kedua/ketiga. 4,9 MB.</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/Kedaiin-Desktop-1.2.15.exe" target="_blank" rel="noopener">Unduh aplikasi (4,9 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-Desktop-1.2.16.exe" target="_blank" rel="noopener">Unduh aplikasi (4,9 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">03 · Tablet pelayan</p>
           <h3>Aplikasi tablet</h3>
           <p>Android. 17,6 MB. Pasang manual (di luar Play Store).</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/Kedaiin-1.2.15.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-1.2.16.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
         </li>
       </ul>
 
@@ -279,7 +289,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.4 21 19.6H3z"/><path d="M12 9.8v4.4"/><path d="M12 17h.01"/></svg>
         <span>Installer belum ditandatangani — Windows bisa menampilkan peringatan “penerbit tidak dikenal”. Panduan: <b>More info → Run anyway</b>.</span>
       </p>
-      <p class="hint">Berkas dari GitHub Release v1.2.15. Aktivasi lisensi ada di layar Pengaturan → Lisensi &amp; Aplikasi. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Printer fisik (thermal LAN/USB/Bluetooth) belum diuji dengan versi ini. Kalau ada yang aneh, laporkan ke kami.</p>
+      <p class="hint">Berkas dari GitHub Release v1.2.16. Aktivasi lisensi ada di layar Pengaturan → Lisensi &amp; Aplikasi. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Printer fisik (thermal LAN/USB/Bluetooth) belum diuji dengan versi ini. Kalau ada yang aneh, laporkan ke kami.</p>
     </div>
   </section>
 
