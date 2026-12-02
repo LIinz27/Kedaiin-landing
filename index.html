@@ -183,39 +183,24 @@
 
   <section class="section" id="baru">
     <div class="wrap">
-      <p class="eyebrow">Rilis 1.2.17 · 1 Desember 2026</p>
-      <h2>Apa yang baru di 1.2.17</h2>
-      <p class="section__lead">Lima perbaikan di sekitar cetak-mencetak: kertas dapur tidak lagi terbuang, status printer tidak lagi menipu, dan hasil cetakan bisa diatur sendiri.</p>
+      <p class="eyebrow">Rilis 1.2.18 · 2 Desember 2026</p>
+      <h2>Apa yang baru di 1.2.18</h2>
+      <p class="section__lead">Dua perbaikan di daftar printer dan antrean cetak: printer yang sama tidak lagi terdaftar dua kali, dan cetakan tidak lagi “kadang keluar kadang tidak”.</p>
 
       <ul class="changes">
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Tiket dapur</p>
-          <h3>Tiket dapur keluar saat kasir menekan “Kirim ke dapur”, bukan setiap item berubah</h3>
-          <p>Dulu tiket baru tercetak setiap kali satu item ditambah atau dihapus, jadi kertas dapur cepat habis dan dapur menerima kertas yang tidak perlu. Sekarang tiket dicetak sekali saat pesanan benar-benar dikirim.</p>
+          <p class="changes__tag changes__tag--new">Daftar printer</p>
+          <h3>Printer yang sama tidak lagi terdaftar dua kali</h3>
+          <p>Aplikasi sekarang mengenali perangkat printernya, bukan alamat jaringannya. Kalau printer yang sama dimasukkan lagi — dengan alamat lain atau lewat pencarian ulang — layar Pengaturan langsung memberi tahu bahwa itu perangkat yang sama, dan ada satu tombol untuk menyatukannya jadi satu printer tanpa hapus-pasang ulang.</p>
         </li>
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Status printer</p>
-          <h3>Tes printer yang gagal tampil merah, bukan hijau</h3>
-          <p>Hasil tes di layar Pengaturan sekarang sesuai kenyataan: berhasil berarti kertas keluar, gagal ditandai merah beserta alasannya. Dulu tes bisa terlihat hijau padahal tidak ada yang tercetak.</p>
-        </li>
-        <li class="reveal">
-          <p class="changes__tag changes__tag--new">Cari printer</p>
-          <h3>Pencarian printer lebih rapi: hasilnya di jendela sendiri, isinya hanya printer yang siap</h3>
-          <p>Hasil pencarian muncul di jendela yang bisa ditutup, dan yang ditawarkan hanya printer yang benar-benar ditemukan dan siap dipakai — tidak lagi bercampur dengan perangkat lain di jaringan.</p>
-        </li>
-        <li class="reveal">
-          <p class="changes__tag changes__tag--new">Bluetooth</p>
-          <h3>Printer Bluetooth dipilih sekali, berikutnya tersambung sendiri</h3>
-          <p>Aplikasi mengingat printer Bluetooth yang sudah dipilih, jadi tidak lagi menanyakan daftar perangkat setiap kali mau mencetak.</p>
-        </li>
-        <li class="reveal">
-          <p class="changes__tag changes__tag--new">Atur cetakan</p>
-          <h3>Hasil cetakan bisa diatur sendiri, dengan tombol “Cetak contoh”</h3>
-          <p>Jarak antar item, huruf lebih besar, lebar kertas 58 atau 80 mm, jumlah salinan, dan teks footer di bawah struk. Sebelum dipakai, tekan Cetak contoh untuk melihat hasilnya lebih dulu.</p>
+          <p class="changes__tag changes__tag--new">Antrean cetak</p>
+          <h3>Cetak tidak lagi “kadang keluar kadang tidak” saat dua stasiun memakai satu printer</h3>
+          <p>Dulu kasir dan dapur bisa mengirim ke printer yang sama hampir bersamaan, padahal printer hanya menerima satu sambungan — sebagian tiket tidak keluar tanpa pesan apa pun. Sekarang kiriman ke printer yang sama antre satu per satu, jadi setiap tiket tetap keluar, hanya berurutan.</p>
         </li>
       </ul>
 
-      <p class="hint">Riwayat 1.2.16 (30 November 2026): lima perbaikan uang pelanggan dan laporan — DP yang sudah masuk tidak bisa hilang, angka laporan sama dengan layar dan berkas CSV, kasir tetap jalan saat internet mati, akun nonaktif langsung terputus, dan struk serta laci dirapikan.</p>
+      <p class="hint">Riwayat 1.2.17 (1 Desember 2026): lima perbaikan cetak — tiket dapur keluar saat “Kirim ke dapur” bukan setiap item berubah, tes printer yang gagal tampil merah, pencarian printer di jendela sendiri dan hanya yang siap, printer Bluetooth dipilih sekali, dan hasil cetakan bisa diatur sendiri.</p>
 
       <ul class="shots">
         <li class="reveal">
@@ -261,27 +246,27 @@
     <div class="wrap">
       <p class="eyebrow">Unduhan</p>
       <h2>Tiga berkas, tiga peran.</h2>
-      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.2.17. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
+      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.2.18. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
 
       <ul class="dl">
         <li class="dl__card dl__card--main reveal">
           <p class="dl__k">01 · Mulai di sini</p>
           <h3>Pemasangan server resto</h3>
           <p>PC server (kasir + dapur). 43 MB.</p>
-          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-Setup-1.2.17.exe" target="_blank" rel="noopener">Versi lengkap (335 MB, untuk PC tanpa internet)</a></p>
-          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-Setup-1.2.17-slim.exe" target="_blank" rel="noopener">Unduh installer (43 MB)</a></p>
+          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Setup-1.2.18.exe" target="_blank" rel="noopener">Versi lengkap (335 MB, untuk PC tanpa internet)</a></p>
+          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Setup-1.2.18-slim.exe" target="_blank" rel="noopener">Unduh installer (43 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">02 · PC kedua &amp; ketiga</p>
           <h3>Aplikasi kasir &amp; pelayan (PC)</h3>
           <p>Untuk PC kedua/ketiga. 4,9 MB.</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-Desktop-1.2.17.exe" target="_blank" rel="noopener">Unduh aplikasi (4,9 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Desktop-1.2.18.exe" target="_blank" rel="noopener">Unduh aplikasi (4,9 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">03 · Tablet pelayan</p>
           <h3>Aplikasi tablet</h3>
           <p>Android. 17,6 MB. Pasang manual (di luar Play Store).</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-1.2.17.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-1.2.18.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
         </li>
       </ul>
 
@@ -289,7 +274,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.4 21 19.6H3z"/><path d="M12 9.8v4.4"/><path d="M12 17h.01"/></svg>
         <span>Installer belum ditandatangani — Windows bisa menampilkan peringatan “penerbit tidak dikenal”. Panduan: <b>More info → Run anyway</b>.</span>
       </p>
-      <p class="hint">Berkas dari GitHub Release v1.2.17. Aktivasi lisensi ada di layar Pengaturan → Lisensi &amp; Aplikasi. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Printer fisik (thermal LAN/USB/Bluetooth) belum diuji dengan versi ini. Kalau ada yang aneh, laporkan ke kami.</p>
+      <p class="hint">Berkas dari GitHub Release v1.2.18. Aktivasi lisensi ada di layar Pengaturan → Lisensi &amp; Aplikasi. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Printer fisik (thermal LAN/USB/Bluetooth) belum diuji dengan versi ini. Kalau ada yang aneh, laporkan ke kami.</p>
     </div>
   </section>
 
