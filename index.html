@@ -183,24 +183,34 @@
 
   <section class="section" id="baru">
     <div class="wrap">
-      <p class="eyebrow">Rilis 1.2.18 · 2 Desember 2026</p>
-      <h2>Apa yang baru di 1.2.18</h2>
-      <p class="section__lead">Dua perbaikan di daftar printer dan antrean cetak: printer yang sama tidak lagi terdaftar dua kali, dan cetakan tidak lagi “kadang keluar kadang tidak”.</p>
+      <p class="eyebrow">Rilis 1.3.2 · 8 Desember 2026</p>
+      <h2>Apa yang baru di 1.3.2</h2>
+      <p class="section__lead">Lisensi aktivasi untuk instalasi baru, printer Bluetooth, tombol matikan/nyalakan layanan, dan perbaikan pemasangan supaya memperbarui aplikasi tidak mengganggu jam buka.</p>
 
       <ul class="changes">
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Daftar printer</p>
-          <h3>Printer yang sama tidak lagi terdaftar dua kali</h3>
-          <p>Aplikasi sekarang mengenali perangkat printernya, bukan alamat jaringannya. Kalau printer yang sama dimasukkan lagi — dengan alamat lain atau lewat pencarian ulang — layar Pengaturan langsung memberi tahu bahwa itu perangkat yang sama, dan ada satu tombol untuk menyatukannya jadi satu printer tanpa hapus-pasang ulang.</p>
+          <p class="changes__tag changes__tag--new">Lisensi</p>
+          <h3>Instalasi baru memakai kode aktivasi dari penjual</h3>
+          <p>Kalau Kedaiin dipasang di PC baru, layar pertama meminta kode aktivasi: salin <b>Kode Minta</b> yang muncul, kirim ke penjual, lalu tempel kode balasan dan tekan Aktifkan. Satu kode untuk satu PC. Toko yang sudah memakai Kedaiin dan hanya memperbarui aplikasi tidak perlu kode baru — pengaturan lisensinya tidak berubah.</p>
         </li>
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Antrean cetak</p>
-          <h3>Cetak tidak lagi “kadang keluar kadang tidak” saat dua stasiun memakai satu printer</h3>
-          <p>Dulu kasir dan dapur bisa mengirim ke printer yang sama hampir bersamaan, padahal printer hanya menerima satu sambungan — sebagian tiket tidak keluar tanpa pesan apa pun. Sekarang kiriman ke printer yang sama antre satu per satu, jadi setiap tiket tetap keluar, hanya berurutan.</p>
+          <p class="changes__tag changes__tag--new">Layanan</p>
+          <h3>Layanan bisa dimatikan dan dinyalakan sendiri</h3>
+          <p>Ada tombol Matikan dan Nyalakan layanan — di layar lokal PC server dan di Pengaturan → Server — lengkap dengan status yang sebenarnya. Menyalakan ulang layanan sekarang tidak ikut mematikan POS yang sedang dipakai kasir.</p>
+        </li>
+        <li class="reveal">
+          <p class="changes__tag changes__tag--new">Printer</p>
+          <h3>Printer Bluetooth (COM) bisa dipakai, antrean cetak tidak lagi mengaku berhasil</h3>
+          <p>Printer Bluetooth yang terbaca Windows sebagai port COM — umumnya printer struk genggam — sekarang bisa dipilih langsung sebagai “Bluetooth (COM)”. Antrean cetak juga memeriksa status printer sebelum mengirim, memberi jeda antar kiriman, dan tidak lagi bilang “terkirim” kalau perangkatnya tidak menjawab.</p>
+        </li>
+        <li class="reveal">
+          <p class="changes__tag changes__tag--new">Pemasangan</p>
+          <h3>Repair dan pasang ulang saat POS hidup tidak gagal lagi</h3>
+          <p>Dulu repair bisa berhenti dengan pesan “ExitCode 5” karena POS masih berjalan. Sekarang POS dihentikan sebentar, dipasang, lalu dinyalakan kembali. Sertifikat HTTPS dibuat lebih andal, aturan firewall ikut diperbaiki saat memperbarui, dan aplikasi menampilkan build yang benar-benar berjalan.</p>
         </li>
       </ul>
 
-      <p class="hint">Riwayat 1.2.17 (1 Desember 2026): lima perbaikan cetak — tiket dapur keluar saat “Kirim ke dapur” bukan setiap item berubah, tes printer yang gagal tampil merah, pencarian printer di jendela sendiri dan hanya yang siap, printer Bluetooth dipilih sekali, dan hasil cetakan bisa diatur sendiri.</p>
+      <p class="hint">Riwayat 1.2.18 (2 Desember 2026): printer yang sama tidak lagi terdaftar dua kali dan antrean cetak tidak lagi acak saat dua stasiun memakai satu printer.</p>
 
       <ul class="shots">
         <li class="reveal">
@@ -246,27 +256,27 @@
     <div class="wrap">
       <p class="eyebrow">Unduhan</p>
       <h2>Tiga berkas, tiga peran.</h2>
-      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.2.18. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
+      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.3.2. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
 
       <ul class="dl">
         <li class="dl__card dl__card--main reveal">
           <p class="dl__k">01 · Mulai di sini</p>
           <h3>Pemasangan server resto</h3>
-          <p>PC server (kasir + dapur). 43 MB.</p>
-          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Setup-1.2.18.exe" target="_blank" rel="noopener">Versi lengkap (335 MB, untuk PC tanpa internet)</a></p>
-          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Setup-1.2.18-slim.exe" target="_blank" rel="noopener">Unduh installer (43 MB)</a></p>
+          <p>PC server (kasir + dapur). 337 MB, tidak perlu internet saat memasang.</p>
+          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/tag/v1.3.2" target="_blank" rel="noopener">Catatan rilis 1.3.2 &amp; daftar pemeriksaan SHA-256</a></p>
+          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-Setup-1.3.2.exe" target="_blank" rel="noopener">Unduh installer (337 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">02 · PC kedua &amp; ketiga</p>
           <h3>Aplikasi kasir &amp; pelayan (PC)</h3>
-          <p>Untuk PC kedua/ketiga. 4,9 MB.</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Desktop-1.2.18.exe" target="_blank" rel="noopener">Unduh aplikasi (4,9 MB)</a></p>
+          <p>Untuk PC kedua/ketiga. 6,3 MB.</p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-Desktop-1.3.2.exe" target="_blank" rel="noopener">Unduh aplikasi (6,3 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">03 · Tablet pelayan</p>
           <h3>Aplikasi tablet</h3>
           <p>Android. 17,6 MB. Pasang manual (di luar Play Store).</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-1.2.18.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-1.3.2.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
         </li>
       </ul>
 
@@ -274,7 +284,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.4 21 19.6H3z"/><path d="M12 9.8v4.4"/><path d="M12 17h.01"/></svg>
         <span>Installer belum ditandatangani — Windows bisa menampilkan peringatan “penerbit tidak dikenal”. Panduan: <b>More info → Run anyway</b>.</span>
       </p>
-      <p class="hint">Berkas dari GitHub Release v1.2.18. Aktivasi lisensi ada di layar Pengaturan → Lisensi &amp; Aplikasi. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Printer fisik (thermal LAN/USB/Bluetooth) belum diuji dengan versi ini. Kalau ada yang aneh, laporkan ke kami.</p>
+      <p class="hint">Berkas dari GitHub Release v1.3.2. Instalasi baru memakai kode aktivasi dari penjual; toko yang sudah berjalan dan hanya memperbarui aplikasi tidak perlu kode baru. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Kalau ada yang aneh, laporkan ke kami.</p>
     </div>
   </section>
 
