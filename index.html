@@ -183,34 +183,34 @@
 
   <section class="section" id="baru">
     <div class="wrap">
-      <p class="eyebrow">Rilis 1.3.2 · 8 Desember 2026</p>
-      <h2>Apa yang baru di 1.3.2</h2>
-      <p class="section__lead">Lisensi aktivasi untuk instalasi baru, printer Bluetooth, tombol matikan/nyalakan layanan, dan perbaikan pemasangan supaya memperbarui aplikasi tidak mengganggu jam buka.</p>
+      <p class="eyebrow">Rilis 1.3.5 · 24 Desember 2026</p>
+      <h2>Apa yang baru di 1.3.5</h2>
+      <p class="section__lead">Rilis ini tidak menambah fitur baru. Isinya perbaikan proses pemasangan dan pembaruan di Windows, yang sebelumnya kadang gagal tanpa penjelasan.</p>
 
       <ul class="changes">
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Lisensi</p>
-          <h3>Instalasi baru memakai kode aktivasi dari penjual</h3>
-          <p>Kalau Kedaiin dipasang di PC baru, layar pertama meminta kode aktivasi: salin <b>Kode Minta</b> yang muncul, kirim ke penjual, lalu tempel kode balasan dan tekan Aktifkan. Satu kode untuk satu PC. Toko yang sudah memakai Kedaiin dan hanya memperbarui aplikasi tidak perlu kode baru — pengaturan lisensinya tidak berubah.</p>
+          <p class="changes__tag changes__tag--new">Pemasang</p>
+          <h3>Pemasang jalan dengan benar di Windows 64-bit</h3>
+          <p>Dulu pemasang kadang memakai PowerShell versi 32-bit, sehingga langkah yang butuh 64-bit gagal. Sekarang versi yang benar dipilih sendiri.</p>
         </li>
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Layanan</p>
-          <h3>Layanan bisa dimatikan dan dinyalakan sendiri</h3>
-          <p>Ada tombol Matikan dan Nyalakan layanan — di layar lokal PC server dan di Pengaturan → Server — lengkap dengan status yang sebenarnya. Menyalakan ulang layanan sekarang tidak ikut mematikan POS yang sedang dipakai kasir.</p>
+          <p class="changes__tag changes__tag--new">Kemajuan</p>
+          <h3>Menunggu layanan siap, dengan catatan kemajuan</h3>
+          <p>Setelah berkas disalin, pemasang menunggu server POS benar-benar menjawab (sampai 180 detik) dan mencatat kemajuannya tiap beberapa detik. Tidak lagi terlihat diam lalu gagal.</p>
         </li>
         <li class="reveal">
-          <p class="changes__tag changes__tag--new">Printer</p>
-          <h3>Printer Bluetooth (COM) bisa dipakai, antrean cetak tidak lagi mengaku berhasil</h3>
-          <p>Printer Bluetooth yang terbaca Windows sebagai port COM — umumnya printer struk genggam — sekarang bisa dipilih langsung sebagai “Bluetooth (COM)”. Antrean cetak juga memeriksa status printer sebelum mengirim, memberi jeda antar kiriman, dan tidak lagi bilang “terkirim” kalau perangkatnya tidak menjawab.</p>
+          <p class="changes__tag changes__tag--new">Log</p>
+          <h3>Log per percobaan</h3>
+          <p>Tiap percobaan peluncuran punya berkas log sendiri. Kalau proses anaknya mati, percobaan itu langsung dihitung gagal saat itu juga — bukan menunggu batas waktu habis.</p>
         </li>
         <li class="reveal">
           <p class="changes__tag changes__tag--new">Pemasangan</p>
-          <h3>Repair dan pasang ulang saat POS hidup tidak gagal lagi</h3>
-          <p>Dulu repair bisa berhenti dengan pesan “ExitCode 5” karena POS masih berjalan. Sekarang POS dihentikan sebentar, dipasang, lalu dinyalakan kembali. Sertifikat HTTPS dibuat lebih andal, aturan firewall ikut diperbaiki saat memperbarui, dan aplikasi menampilkan build yang benar-benar berjalan.</p>
+          <h3>Fase penghenti dilewati saat belum ada instalasi</h3>
+          <p>Pada pemasangan baru, pemasang tidak lagi mencoba menghentikan POS yang belum ada. Pada perbaikan atau pasang ulang di atas instalasi lama, fase itu tetap jalan dan meninggalkan jejak langkah bertimestamp.</p>
         </li>
       </ul>
 
-      <p class="hint">Riwayat 1.2.18 (2 Desember 2026): printer yang sama tidak lagi terdaftar dua kali dan antrean cetak tidak lagi acak saat dua stasiun memakai satu printer.</p>
+      <p class="hint">Riwayat 1.3.2 (8 Desember 2026): kode aktivasi untuk instalasi baru, tombol matikan/nyalakan layanan, printer Bluetooth (COM), dan repair saat POS hidup tidak gagal lagi.</p>
 
       <ul class="shots">
         <li class="reveal">
@@ -256,27 +256,27 @@
     <div class="wrap">
       <p class="eyebrow">Unduhan</p>
       <h2>Tiga berkas, tiga peran.</h2>
-      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.3.2. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
+      <p class="section__lead">Semua berkas diunduh langsung dari halaman rilis GitHub, versi 1.3.5. Pilih yang sesuai dengan PC atau tablet yang dipakai.</p>
 
       <ul class="dl">
         <li class="dl__card dl__card--main reveal">
           <p class="dl__k">01 · Mulai di sini</p>
           <h3>Pemasangan server resto</h3>
-          <p>PC server (kasir + dapur). 337 MB, tidak perlu internet saat memasang.</p>
-          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/tag/v1.3.2" target="_blank" rel="noopener">Catatan rilis 1.3.2 &amp; daftar pemeriksaan SHA-256</a></p>
-          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-Setup-1.3.2.exe" target="_blank" rel="noopener">Unduh installer (337 MB)</a></p>
+          <p>PC server (kasir + dapur). 338 MB, tidak perlu internet saat memasang.</p>
+          <p class="dl__alt"><a class="link" href="https://github.com/LIinz27/Kedaiin-release/releases/tag/v1.3.5" target="_blank" rel="noopener">Catatan rilis 1.3.5 &amp; daftar pemeriksaan SHA-256</a></p>
+          <p class="dl__act"><a class="btn btn--primary" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/Kedaiin-Setup-1.3.5.exe" target="_blank" rel="noopener">Unduh installer (338 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">02 · PC kedua &amp; ketiga</p>
           <h3>Aplikasi kasir &amp; pelayan (PC)</h3>
           <p>Untuk PC kedua/ketiga. 6,3 MB.</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-Desktop-1.3.2.exe" target="_blank" rel="noopener">Unduh aplikasi (6,3 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/Kedaiin-Desktop-1.3.5.exe" target="_blank" rel="noopener">Unduh aplikasi (6,3 MB)</a></p>
         </li>
         <li class="dl__card reveal">
           <p class="dl__k">03 · Tablet pelayan</p>
           <h3>Aplikasi tablet</h3>
           <p>Android. 17,6 MB. Pasang manual (di luar Play Store).</p>
-          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-1.3.2.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
+          <p class="dl__act"><a class="btn btn--ghost" href="https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/Kedaiin-1.3.5.apk" target="_blank" rel="noopener">Unduh APK (17,6 MB)</a></p>
         </li>
       </ul>
 
@@ -284,7 +284,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.4 21 19.6H3z"/><path d="M12 9.8v4.4"/><path d="M12 17h.01"/></svg>
         <span>Installer belum ditandatangani — Windows bisa menampilkan peringatan “penerbit tidak dikenal”. Panduan: <b>More info → Run anyway</b>.</span>
       </p>
-      <p class="hint">Berkas dari GitHub Release v1.3.2. Instalasi baru memakai kode aktivasi dari penjual; toko yang sudah berjalan dan hanya memperbarui aplikasi tidak perlu kode baru. Versi ini sudah diuji di satu laptop Windows, termasuk tombol pembaruan di dalam aplikasi, tapi belum menyeluruh — mesin lain dengan antivirus atau port berbeda belum dicoba. Kalau ada yang aneh, laporkan ke kami.</p>
+      <p class="hint">Berkas dari GitHub Release v1.3.5. Instalasi baru memakai kode aktivasi dari penjual; toko yang sudah berjalan dan hanya memperbarui aplikasi tidak perlu kode baru. Pembaruan di dalam aplikasi (Pengaturan → Pembaruan) bisa dipakai dari versi 1.2.18 ke atas; PC di bawah 1.2.18 memasang installer ini sekali dan data toko tidak dihapus. Kalau ada yang aneh, laporkan ke kami.</p>
     </div>
   </section>
 
