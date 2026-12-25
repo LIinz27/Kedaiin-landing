@@ -61,29 +61,20 @@ Ganti `width`/`height` di `index.html` bila rasio gambar berubah, dan perbarui `
 ## Publikasi
 
 Repo publik: <https://github.com/LIinz27/Kedaiin-landing> — GitHub Pages dari branch `main`,
-folder `/ (root)`. URL sementara (aktif):
+folder `/ (root)`. Alamat resmi (aktif sejak 2026-12-25):
 
-<https://liinz27.github.io/Kedaiin-landing/>
+<https://kedaiin.biz.id/>
+
+`CNAME` berisi `kedaiin.biz.id`; `http://` dan `www.` dialihkan (301) ke `https://kedaiin.biz.id/`.
+URL lama `https://liinz27.github.io/Kedaiin-landing/` ikut dialihkan oleh GitHub Pages — jangan
+dipakai di `canonical`/OG.
 
 Setiap `git push` ke `main` menerbitkan ulang halaman dalam ~1 menit.
 
-### Custom domain `kedaiin.id` — BELUM AKTIF
+### Custom domain `kedaiin.biz.id` — AKTIF
 
-Domain **belum dibeli**, jadi DNS belum diubah dan GitHub Pages belum diarahkan. Jangan
-menganggap `kedaiin.id` hidup sampai dua langkah di bawah selesai.
+DNS (registrar): A `@` → 185.199.108–111.153, CNAME `www` → `liinz27.github.io`.
+GitHub → Settings → Pages: Custom domain `kedaiin.biz.id`, **Enforce HTTPS** tercentang.
 
-1. **DNS di registrar** (setelah domain dibeli):
-
-   | Tipe | Nama | Nilai |
-   |---|---|---|
-   | A | `@` | `185.199.108.153` |
-   | A | `@` | `185.199.109.153` |
-   | A | `@` | `185.199.110.153` |
-   | A | `@` | `185.199.111.153` |
-   | CNAME | `www` | `liinz27.github.io` |
-
-2. **GitHub** → repo → Settings → Pages → Custom domain: `kedaiin.id` (atau `www.kedaiin.id`),
-   Save; tunggu sertifikat terbit, lalu centang **Enforce HTTPS**.
-
-Setelah itu `canonical`, `og:url`, dan `og:image` di `index.html` sudah menunjuk `https://kedaiin.id/`
-sehingga tidak perlu diubah lagi.
+`canonical`, `og:url`, `og:image`, dan `twitter:image` di `index.html` menunjuk
+`https://kedaiin.biz.id/...`. Kalau domain pindah lagi, ganti keempatnya + `CNAME` + baris ini.
