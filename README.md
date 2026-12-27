@@ -22,6 +22,16 @@ tanya jawab → penutup.
 - Nomor WhatsApp ada di tiga tempat (`wa.me/62895415204242`) dan sekali sebagai teks
   (`0895-4152-04242`). Ganti semuanya kalau nomor berubah.
 
+## Halaman 404
+
+`404.html` disajikan GitHub Pages untuk path apa pun yang tidak ada. Gaya memakai `styles.css`
+yang sama (bagian `.err`), header dan footer disalin dari `index.html`; tanpa `main.js`,
+tanpa canonical/OG, dengan `robots noindex`.
+
+- Semua tautan dan berkas di `404.html` wajib diawali `/` (`/styles.css`, `/#unduh`), karena
+  halaman ini juga tampil di path bertingkat (`/a/b/c`).
+- WhatsApp, nomor telepon, dan tombol header harus ikut diubah kalau nomor/versi berubah.
+
 ## Mengganti gambar
 
 | Berkas | Dipakai di | Ukuran |

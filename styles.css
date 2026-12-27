@@ -798,6 +798,24 @@ html.js .changes > li:nth-child(3),
 html.js .dl > li:nth-child(3) { --rd: 90ms; }
 html.js .changes > li:nth-child(4) { --rd: 135ms; }
 
+/* ── halaman 404 (404.html) ────────────────────────────────── */
+.err { padding-bottom: var(--s9); }
+.err .wrap { position: relative; z-index: 1; } /* teks di atas bentuk latar .hero::before */
+.err__code {
+  font-family: var(--mono);
+  font-size: clamp(4rem, 1.5rem + 14vw, 8.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: var(--brick);
+  margin-bottom: var(--s5);
+}
+.err .lead { max-width: 52ch; }
+@media (max-width: 680px) {
+  .err { padding-bottom: var(--s8); }
+  .err__code { margin-bottom: var(--s4); }
+}
+
 /* ── gerak dimatikan: semua transisi 0s, reveal langsung terlihat ── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
